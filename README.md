@@ -6,7 +6,7 @@ Seismotectonic &amp; Geospatial Characterization of the Sinai Subplate (1973-202
 
 **Author:** Mahmoud Mohammed Ahmed Salem  
 **Academic Background:** B.Sc. in Geophysics (First in Division) & Pre-Master Coursework in Applied Geophysics, Zagazig University  
-**Portfolio:** [github.com/MAHMOUDSALEMGEO](https://github.com/MAHMOUDSALEMGEO)  
+**Portfolio:** [github.com/MAHMODSALEMGEO](https://github.com/MAHMODSALEMGEO)  
 
 ---
 
